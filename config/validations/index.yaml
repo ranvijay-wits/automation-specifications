@@ -584,36 +584,24 @@ _TESTS_:
                 - _NAME_: ITEMS_CATEGORY_ID
                   attr: $.message.catalog['bpp/providers'][*].items[*].category_id
                   valid:
-                    - Fruits and Vegetables
-                    - Masala & Seasoning
-                    - Oil & Ghee
-                    - Eggs, Meat & Fish
-                    - Bakery, Cakes & Dairy
-                    - Pet Care
-                    - Detergents and Dishwash
-                    - Dairy and Cheese
-                    - Snacks, Dry Fruits, Nuts
-                    - Pasta, Soup and Noodles
-                    - Cereals and Breakfast
-                    - Sauces, Spreads and Dips
-                    - Chocolates and Biscuits
-                    - Cooking and Baking Needs
-                    - Tinned and Processed Food
-                    - Atta, Flours and Sooji
-                    - Rice and Rice Products
-                    - Dals and Pulses
-                    - Salt, Sugar and Jaggery
-                    - Energy and Soft Drinks
-                    - Water
-                    - Tea and Coffee
-                    - Fruit Juices and Fruit Drinks
-                    - Snacks and Namkeen
-                    - Ready to Cook and Eat
-                    - Pickles and Chutney
-                    - Indian Sweets
-                    - Frozen Vegetables
-                    - Frozen Snacks
-                    - Gift Voucher
+                    - Seed
+                    - Grafting
+                    - Sapling
+                    - Bulb
+                    - Clove
+                    - Corm
+                    - Rhizome
+                    - Stem Cutting
+                    - Sucker
+                    - Tissue Culture
+                    - Tuber
+                    - Spawn
+                    - Fertilizer
+                    - Pesticide
+                    - Pump
+                    - Sprayer
+                    - Field equipment
+                    - Cattle Feed
                   _RETURN_: attr all in valid
                 - _NAME_: ITEMS_FULFILLMENT_ID
                   attr: $.message.catalog['bpp/providers'][*].items[*].fulfillment_id
@@ -641,164 +629,34 @@ _TESTS_:
                 - _NAME_: ITEMS_AVAILABLE_ON_COD
                   attr: $.message.catalog['bpp/providers'][*].items[*]['@ondc/org/available_on_cod']
                   _RETURN_: attr are present
-                - _NAME_: ITEMS_STATUTORY_REQS_PREPACKAGED_FOOD_ADDITIVES_INFO
-                  attr: $.message.catalog['bpp/providers'][*].items[*]['@ondc/org/statutory_reqs_prepackaged_food'].additives_info
-                  category: $.message.catalog['bpp/providers'][*].items[*].category_id
-                  _CONTINUE_: "!(attr are present) || !(category are present) || !(category all in
-                    applicable_categories)"
-                  _RETURN_: attr are present
-                  applicable_categories:
-                    - Fruits and Vegetables
-                    - Bakery, Cakes & Dairy
-                    - Dairy and Cheese
-                    - Snacks, Dry Fruits, Nuts
-                    - Cereals and Breakfast
-                    - Sauces, Spreads and Dips
-                    - Chocolates and Biscuits
-                    - Tinned and Processed Food
-                    - Energy and Soft Drinks
-                    - Fruit Juices and Fruit Drinks
-                    - Snacks and Namkeen
-                    - Ready to Cook and Eat
-                    - Pickles and Chutney
-                    - Indian Sweets
-                    - Frozen Snacks
-                    - Beverages
-                    - Snacks & Branded Foods
-                - _NAME_: ITEMS_STATUTORY_REQS_PREPACKAGED_FOOD_BRAND_OWNER_FSSAI_LICENSE_NO
-                  attr: $.message.catalog['bpp/providers'][*].items[*]['@ondc/org/statutory_reqs_prepackaged_food'].brand_owner_FSSAI_license_no
-                  category: $.message.catalog['bpp/providers'][*].items[*].category_id
-                  _CONTINUE_: "!(attr are present) || !(category are present) || !(category all in
-                    applicable_categories)"
-                  _RETURN_: attr are present
-                  applicable_categories:
-                    - Fruits and Vegetables
-                    - Bakery, Cakes & Dairy
-                    - Dairy and Cheese
-                    - Snacks, Dry Fruits, Nuts
-                    - Cereals and Breakfast
-                    - Sauces, Spreads and Dips
-                    - Chocolates and Biscuits
-                    - Tinned and Processed Food
-                    - Energy and Soft Drinks
-                    - Fruit Juices and Fruit Drinks
-                    - Snacks and Namkeen
-                    - Ready to Cook and Eat
-                    - Pickles and Chutney
-                    - Indian Sweets
-                    - Frozen Snacks
-                    - Beverages
-                    - Snacks & Branded Foods
-                - _NAME_: ITEMS_STATUTORY_REQS_PREPACKAGED_FOOD_IMPORTER_FSSAI_LICENSE_NO
-                  attr: $.message.catalog['bpp/providers'][*].items[*]['@ondc/org/statutory_reqs_prepackaged_food'].importer_FSSAI_license_no
-                  category: $.message.catalog['bpp/providers'][*].items[*].category_id
-                  _CONTINUE_: "!(attr are present) ||!(category are present) || !(category all in
-                    applicable_categories)"
-                  _RETURN_: attr are present
-                  applicable_categories:
-                    - Fruits and Vegetables
-                    - Bakery, Cakes & Dairy
-                    - Dairy and Cheese
-                    - Snacks, Dry Fruits, Nuts
-                    - Cereals and Breakfast
-                    - Sauces, Spreads and Dips
-                    - Chocolates and Biscuits
-                    - Tinned and Processed Food
-                    - Energy and Soft Drinks
-                    - Fruit Juices and Fruit Drinks
-                    - Snacks and Namkeen
-                    - Ready to Cook and Eat
-                    - Pickles and Chutney
-                    - Indian Sweets
-                    - Frozen Snacks
-                    - Beverages
-                    - Snacks & Branded Foods
-                - _NAME_: ITEMS_STATUTORY_REQS_PREPACKAGED_FOOD_NUTRITIONAL_INFO
-                  attr: $.message.catalog['bpp/providers'][*].items[*]['@ondc/org/statutory_reqs_prepackaged_food'].nutritional_info
-                  category: $.message.catalog['bpp/providers'][*].items[*].category_id
-                  _CONTINUE_: "!(attr are present) ||!(category are present) || !(category all in
-                    applicable_categories)"
-                  _RETURN_: attr are present
-                  applicable_categories:
-                    - Fruits and Vegetables
-                    - Bakery, Cakes & Dairy
-                    - Dairy and Cheese
-                    - Snacks, Dry Fruits, Nuts
-                    - Cereals and Breakfast
-                    - Sauces, Spreads and Dips
-                    - Chocolates and Biscuits
-                    - Tinned and Processed Food
-                    - Energy and Soft Drinks
-                    - Fruit Juices and Fruit Drinks
-                    - Snacks and Namkeen
-                    - Ready to Cook and Eat
-                    - Pickles and Chutney
-                    - Indian Sweets
-                    - Frozen Snacks
-                    - Beverages
-                    - Snacks & Branded Foods
-                - _NAME_: ITEMS_STATUTORY_REQS_PREPACKAGED_FOOD_OTHER_FSSAI_LICENSE_NO
-                  attr: $.message.catalog['bpp/providers'][*].items[*]['@ondc/org/statutory_reqs_prepackaged_food'].other_FSSAI_license_no
-                  category: $.message.catalog['bpp/providers'][*].items[*].category_id
-                  _CONTINUE_: "!(attr are present) || !(category all in applicable_categories)"
-                  _RETURN_: attr are present
-                  applicable_categories:
-                    - Fruits and Vegetables
-                    - Bakery, Cakes & Dairy
-                    - Dairy and Cheese
-                    - Snacks, Dry Fruits, Nuts
-                    - Cereals and Breakfast
-                    - Sauces, Spreads and Dips
-                    - Chocolates and Biscuits
-                    - Tinned and Processed Food
-                    - Energy and Soft Drinks
-                    - Fruit Juices and Fruit Drinks
-                    - Snacks and Namkeen
-                    - Ready to Cook and Eat
-                    - Pickles and Chutney
-                    - Indian Sweets
-                    - Frozen Snacks
-                    - Beverages
-                    - Snacks & Branded Foods
                 - _NAME_: ITEMS_STATUTORY_REQS_PACKAGED_COMMODITIES_COMMON_OR_GENERIC_NAME_OF_COMMODITY
                   attr: $.message.catalog['bpp/providers'][*].items[*]['@ondc/org/statutory_reqs_packaged_commodities'].common_or_generic_name_of_commodity
                   category: $.message.catalog['bpp/providers'][*].items[*].category_id
                   _CONTINUE_: "!(attr are present) || !(category are present) || !(category all in
                     applicable_categories)"
                   applicable_categories:
-                    - Fruits and Vegetables
-                    - Masala & Seasoning
-                    - Oil & Ghee
-                    - Eggs, Meat & Fish
-                    - Bakery, Cakes & Dairy
-                    - Pet Care
-                    - Detergents and Dishwash
-                    - Dairy and Cheese
-                    - Snacks, Dry Fruits, Nuts
-                    - Pasta, Soup and Noodles
-                    - Cereals and Breakfast
-                    - Sauces, Spreads and Dips
-                    - Chocolates and Biscuits
-                    - Cooking and Baking Needs
-                    - Tinned and Processed Food
-                    - Atta, Flours and Sooji
-                    - Rice and Rice Products
-                    - Dals and Pulses
-                    - Salt, Sugar and Jaggery
-                    - Energy and Soft Drinks
-                    - Water
-                    - Tea and Coffee
-                    - Fruit Juices and Fruit Drinks
-                    - Snacks and Namkeen
-                    - Ready to Cook and Eat
-                    - Pickles and Chutney
-                    - Indian Sweets
-                    - Frozen Vegetables
-                    - Frozen Snacks
-                    - Foodgrains
-                    - Beauty & Hygiene
-                    - Kitchen Accessories
-                    - Baby Care
+                    - Planting Material
+                    - Agri Chemicals
+                    - Tools & Machinery
+                    - Animal Nutrition
+                    - Seed
+                    - Grafting
+                    - Sapling
+                    - Bulb
+                    - Clove
+                    - Corm
+                    - Rhizome
+                    - Stem Cutting
+                    - Sucker
+                    - Tissue Culture
+                    - Tuber
+                    - Spawn
+                    - Fertilizer
+                    - Pesticide
+                    - Pump
+                    - Sprayer
+                    - Field equipment
+                    - Cattle Feed
                   _RETURN_: attr are present
                 - _NAME_: ITEMS_STATUTORY_REQS_PACKAGED_COMMODITIES_MANUFACTURER_OR_PACKER_ADDRESS
                   attr: $.message.catalog['bpp/providers'][*].items[*]['@ondc/org/statutory_reqs_packaged_commodities'].manufacturer_or_packer_address
@@ -806,39 +664,28 @@ _TESTS_:
                   _CONTINUE_: "!(attr are present) || !(category are present) || !(category all in
                     applicable_categories)"
                   applicable_categories:
-                    - Fruits and Vegetables
-                    - Masala & Seasoning
-                    - Oil & Ghee
-                    - Eggs, Meat & Fish
-                    - Bakery, Cakes & Dairy
-                    - Pet Care
-                    - Detergents and Dishwash
-                    - Dairy and Cheese
-                    - Snacks, Dry Fruits, Nuts
-                    - Pasta, Soup and Noodles
-                    - Cereals and Breakfast
-                    - Sauces, Spreads and Dips
-                    - Chocolates and Biscuits
-                    - Cooking and Baking Needs
-                    - Tinned and Processed Food
-                    - Atta, Flours and Sooji
-                    - Rice and Rice Products
-                    - Dals and Pulses
-                    - Salt, Sugar and Jaggery
-                    - Energy and Soft Drinks
-                    - Water
-                    - Tea and Coffee
-                    - Fruit Juices and Fruit Drinks
-                    - Snacks and Namkeen
-                    - Ready to Cook and Eat
-                    - Pickles and Chutney
-                    - Indian Sweets
-                    - Frozen Vegetables
-                    - Frozen Snacks
-                    - Foodgrains
-                    - Beauty & Hygiene
-                    - Kitchen Accessories
-                    - Baby Care
+                    - Planting Material
+                    - Agri Chemicals
+                    - Tools & Machinery
+                    - Animal Nutrition
+                    - Seed
+                    - Grafting
+                    - Sapling
+                    - Bulb
+                    - Clove
+                    - Corm
+                    - Rhizome
+                    - Stem Cutting
+                    - Sucker
+                    - Tissue Culture
+                    - Tuber
+                    - Spawn
+                    - Fertilizer
+                    - Pesticide
+                    - Pump
+                    - Sprayer
+                    - Field equipment
+                    - Cattle Feed
                   _RETURN_: attr are present
                 - _NAME_: ITEMS_STATUTORY_REQS_PACKAGED_COMMODITIES_MANUFACTURER_OR_PACKER_NAME
                   attr: $.message.catalog['bpp/providers'][*].items[*]['@ondc/org/statutory_reqs_packaged_commodities'].manufacturer_or_packer_name
@@ -846,39 +693,28 @@ _TESTS_:
                   _CONTINUE_: "!(attr are present) || !(category are present) || !(category all in
                     applicable_categories)"
                   applicable_categories:
-                    - Fruits and Vegetables
-                    - Masala & Seasoning
-                    - Oil & Ghee
-                    - Eggs, Meat & Fish
-                    - Bakery, Cakes & Dairy
-                    - Pet Care
-                    - Detergents and Dishwash
-                    - Dairy and Cheese
-                    - Snacks, Dry Fruits, Nuts
-                    - Pasta, Soup and Noodles
-                    - Cereals and Breakfast
-                    - Sauces, Spreads and Dips
-                    - Chocolates and Biscuits
-                    - Cooking and Baking Needs
-                    - Tinned and Processed Food
-                    - Atta, Flours and Sooji
-                    - Rice and Rice Products
-                    - Dals and Pulses
-                    - Salt, Sugar and Jaggery
-                    - Energy and Soft Drinks
-                    - Water
-                    - Tea and Coffee
-                    - Fruit Juices and Fruit Drinks
-                    - Snacks and Namkeen
-                    - Ready to Cook and Eat
-                    - Pickles and Chutney
-                    - Indian Sweets
-                    - Frozen Vegetables
-                    - Frozen Snacks
-                    - Foodgrains
-                    - Beauty & Hygiene
-                    - Kitchen Accessories
-                    - Baby Care
+                    - Planting Material
+                    - Agri Chemicals
+                    - Tools & Machinery
+                    - Animal Nutrition
+                    - Seed
+                    - Grafting
+                    - Sapling
+                    - Bulb
+                    - Clove
+                    - Corm
+                    - Rhizome
+                    - Stem Cutting
+                    - Sucker
+                    - Tissue Culture
+                    - Tuber
+                    - Spawn
+                    - Fertilizer
+                    - Pesticide
+                    - Pump
+                    - Sprayer
+                    - Field equipment
+                    - Cattle Feed
                   _RETURN_: attr are present
                 - _NAME_: ITEMS_STATUTORY_REQS_PACKAGED_COMMODITIES_MONTH_YEAR_OF_MANUFACTURE_PACKING_IMPORT
                   attr: $.message.catalog['bpp/providers'][*].items[*]['@ondc/org/statutory_reqs_packaged_commodities'].month_year_of_manufacture_packing_import
@@ -886,39 +722,28 @@ _TESTS_:
                   _CONTINUE_: "!(attr are present) || !(category are present) || !(category all in
                     applicable_categories)"
                   applicable_categories:
-                    - Fruits and Vegetables
-                    - Masala & Seasoning
-                    - Oil & Ghee
-                    - Eggs, Meat & Fish
-                    - Bakery, Cakes & Dairy
-                    - Pet Care
-                    - Detergents and Dishwash
-                    - Dairy and Cheese
-                    - Snacks, Dry Fruits, Nuts
-                    - Pasta, Soup and Noodles
-                    - Cereals and Breakfast
-                    - Sauces, Spreads and Dips
-                    - Chocolates and Biscuits
-                    - Cooking and Baking Needs
-                    - Tinned and Processed Food
-                    - Atta, Flours and Sooji
-                    - Rice and Rice Products
-                    - Dals and Pulses
-                    - Salt, Sugar and Jaggery
-                    - Energy and Soft Drinks
-                    - Water
-                    - Tea and Coffee
-                    - Fruit Juices and Fruit Drinks
-                    - Snacks and Namkeen
-                    - Ready to Cook and Eat
-                    - Pickles and Chutney
-                    - Indian Sweets
-                    - Frozen Vegetables
-                    - Frozen Snacks
-                    - Foodgrains
-                    - Beauty & Hygiene
-                    - Kitchen Accessories
-                    - Baby Care
+                    - Planting Material
+                    - Agri Chemicals
+                    - Tools & Machinery
+                    - Animal Nutrition
+                    - Seed
+                    - Grafting
+                    - Sapling
+                    - Bulb
+                    - Clove
+                    - Corm
+                    - Rhizome
+                    - Stem Cutting
+                    - Sucker
+                    - Tissue Culture
+                    - Tuber
+                    - Spawn
+                    - Fertilizer
+                    - Pesticide
+                    - Pump
+                    - Sprayer
+                    - Field equipment
+                    - Cattle Feed
                   _RETURN_: attr are present
                 - _NAME_: ITEMS_TAGS
                   _RETURN_:

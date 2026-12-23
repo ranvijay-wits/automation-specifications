@@ -154,7 +154,7 @@ steps:
     unsolicited: false
     description: On-select response to select
     mock:
-      generate: LyoqCiAqIEdlbmVyYXRlcyB0aGUgbW9jayBwYXlsb2FkIGZvciBhbiBBUEkgY2FsbCBpbiB0aGUgdHJhbnNhY3Rpb24gZmxvdy4KICogVGhpcyBmdW5jdGlvbiBhbGxvd3MgY3VzdG9taXphdGlvbiBvZiB0aGUgZGVmYXVsdCBwYXlsb2FkIHVzaW5nIHNlc3Npb24gZGF0YQogKiBmcm9tIHByZXZpb3VzIHN0ZXBzIGFuZCB1c2VyIGlucHV0cy4KICogCiAqIEBwYXJhbSB7T2JqZWN0fSBkZWZhdWx0UGF5bG9hZCAtIFRoZSBiYXNlIHBheWxvYWQgb2JqZWN0IHdpdGggY29udGV4dCBhbHJlYWR5IHBvcHVsYXRlZC4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhIC0gRGF0YSBjb2xsZWN0ZWQgZnJvbSBwcmV2aW91cyB0cmFuc2FjdGlvbiBzdGVwcy4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhLnVzZXJfaW5wdXRzIC0gVXNlci1wcm92aWRlZCBpbnB1dCB2YWx1ZXMgZm9yIHRoaXMgc3RlcC4KICogQHBhcmFtIHsqfSBzZXNzaW9uRGF0YS5ba2V5XSAtIEFueSBzYXZlZCBkYXRhIGZyb20gcHJldmlvdXMgc3RlcHMgKGRlZmluZWQgaW4gc2F2ZURhdGEgY29uZmlnKS4KICogCiAqIEByZXR1cm5zIHtPYmplY3R9IFRoZSBnZW5lcmF0ZWQgcGF5bG9hZCBvYmplY3QgdG8gYmUgc2VudCBpbiB0aGUgQVBJIHJlcXVlc3QuCiAqLwpmdW5jdGlvbiBjcmVhdGVRdW90ZSgKCXNlbGVjdGVkSXRlbXMsCglzZXNzaW9uRGF0YSwKCWRlZmF1bHRQYXlsb2FkLAoJZnVsZmlsbG1lbnRzLAoJY2FuY2VsbGVkID0gZmFsc2UKKSB7CgoJbGV0IHRvdGFsUHJpY2UgPSAwOwoJbGV0IHRvdGFsUXVhbnRpdHkgPSAwOwoJbGV0IGl0ZW1TZXQgPSBuZXcgU2V0KCk7CglsZXQgYnJlYWt1cE9iamVjdCA9IFtdOwoJY29uc3QgY2F0YWxvZ0l0ZW1zID0gc2Vzc2lvbkRhdGEuUkVUMTBDYXRhbG9nLmNhdGFsb2dbCgkJImJwcC9wcm92aWRlcnMiCgldWzBdLml0ZW1zLmZpbHRlcigoaSkgPT4gewoJCWNvbnN0IGlkTWFwID0gc2VsZWN0ZWRJdGVtcy5tYXAoKGl0ZW0pID0+IGl0ZW0uaWQpOwoJCXJldHVybiBpZE1hcC5pbmNsdWRlcyhpLmlkKTsKCX0pOwoJCglmb3IgKGNvbnN0IHNlbGVjdGVkSXRlbSBvZiBzZWxlY3RlZEl0ZW1zID8/IFtdKSB7CgkJY29uc3QgZnVsZmlsbG1lbnQgPSBmdWxmaWxsbWVudHMuZmluZCgKCQkJKGYpID0+IGYuaWQgPT09IHNlbGVjdGVkSXRlbS5mdWxmaWxsbWVudF9pZAoJCSk7CgkJaWYgKAoJCQkhZnVsZmlsbG1lbnQgfHwKCQkJIVsiRGVsaXZlcnkiLCAiU2VsZi1QaWNrdXAiLCAiQnV5ZXItRGVsaXZlcnkiXS5pbmNsdWRlcygKCQkJCWZ1bGZpbGxtZW50LnR5cGUgPz8gIiIKCQkJKQoJCSkgewoJCQljb250aW51ZTsKCQl9CgkJY29uc3QgY2F0YWxvZ0l0ZW0gPSBjYXRhbG9nSXRlbXMuZmluZCgoaSkgPT4gaS5pZCA9PT0gc2VsZWN0ZWRJdGVtLmlkKTsKCQlpZiAoIWNhdGFsb2dJdGVtKSBjb250aW51ZTsgLy8gU2tpcCBpZiBpdGVtIG5vdCBmb3VuZCBpbiBjYXRhbG9nCgoJCWNvbnN0IHF1YW50aXR5ID0gY2FuY2VsbGVkID8gMCA6IHNlbGVjdGVkSXRlbS5jb3VudCA/PyAxOwoJCWNvbnN0IHByaWNlID0gcGFyc2VGbG9hdChjYXRhbG9nSXRlbS5wcmljZS52YWx1ZSkgKiBxdWFudGl0eTsKCQl0b3RhbFByaWNlICs9IHByaWNlOwoKCQljb25zdCBicmVha3VwQ2xvbmUgPSBKU09OLnBhcnNlKAoJCQlKU09OLnN0cmluZ2lmeShicmVha3VwSXRlbSkKCQkpOwoJCWJyZWFrdXBDbG9uZVsiQG9uZGMvb3JnL2l0ZW1faWQiXSA9IGNhdGFsb2dJdGVtLmlkOwoJCWJyZWFrdXBDbG9uZS50aXRsZSA9IGNhdGFsb2dJdGVtLmRlc2NyaXB0b3IubmFtZTsKCQlicmVha3VwQ2xvbmVbIkBvbmRjL29yZy9pdGVtX3F1YW50aXR5Il0uY291bnQgPSBxdWFudGl0eTsKCQlicmVha3VwQ2xvbmUucHJpY2UudmFsdWUgPSBgJHtwcmljZS50b0ZpeGVkKDIpfWA7CgkJYnJlYWt1cENsb25lLml0ZW0ucHJpY2UudmFsdWUgPSBjYXRhbG9nSXRlbS5wcmljZS52YWx1ZTsKCQlicmVha3VwT2JqZWN0LnB1c2goYnJlYWt1cENsb25lKTsKCgkJaWYgKHNlc3Npb25EYXRhLm91dF9vZl9zdG9ja19pdGVtX2lkcz8uaW5jbHVkZXMoY2F0YWxvZ0l0ZW0uaWQpKSB7CgkJCWJyZWFrdXBDbG9uZS5pdGVtLnF1YW50aXR5LmF2YWlsYWJsZS5jb3VudCA9ICIwIjsKCQkJYnJlYWt1cENsb25lLml0ZW0ucXVhbnRpdHkubWF4aW11bS5jb3VudCA9ICIwIjsKCQkJYnJlYWt1cENsb25lWyJAb25kYy9vcmcvdGl0bGVfdHlwZSJdID0gIml0ZW0iOwoJCQlkZWZhdWx0UGF5bG9hZC5lcnJvciA9IHsKCQkJCXR5cGU6ICJET01BSU4tRVJST1IiLAoJCQkJY29kZTogIjQwMDAyIiwKCQkJCW1lc3NhZ2U6IGBJdGVtIHdpdGggaWQ6ICR7Y2F0YWxvZ0l0ZW0uaWR9IGlzIG91dCBvZiBzdG9ja2AsCgkJCX07CgkJfSBlbHNlIHsKCQkJdG90YWxRdWFudGl0eSArPSBzZWxlY3RlZEl0ZW0uY291bnQgPz8gMDsKCQkJaWYgKHF1YW50aXR5ID4gMCkgaXRlbVNldC5hZGQoY2F0YWxvZ0l0ZW0uaWQpOwoJCX0KCgkJaWYgKHNlc3Npb25EYXRhLnNlYXJjaF9iYXBfdGVybXM/Lmxpc3Q/LnNvbWUodCA9PiB0LmNvZGUgPT09ICIwMEEiKSkgewoJCQlmb3IgKGNvbnN0IGZlZSBvZiBucEZlZXNicmVha3VwKSB7CgkJCQljb25zdCBmZWVDbG9uZSA9IEpTT04ucGFyc2UoSlNPTi5zdHJpbmdpZnkoZmVlKSk7CgkJCQlmZWVDbG9uZVsiQG9uZGMvb3JnL2l0ZW1faWQiXSA9IGNhdGFsb2dJdGVtLmlkOwoJCQkJYnJlYWt1cE9iamVjdC5wdXNoKGZlZUNsb25lKTsKCQkJCXRvdGFsUHJpY2UgKz0gcGFyc2VGbG9hdChmZWVDbG9uZS5wcmljZS52YWx1ZSA/PyAiMCIpOwoJCQl9CgkJfQoJfQoKCWJyZWFrdXBPYmplY3QucHVzaChicmVha3VwWzBdKTsKCWJyZWFrdXBPYmplY3QucHVzaChicmVha3VwWzFdKTsKCWlmIChzZXNzaW9uRGF0YS5zZWxlY3RlZF9vZmZlcnMgJiYgc2Vzc2lvbkRhdGEuc2VsZWN0ZWRfb2ZmZXJzLmxlbmd0aCA+IDApIHsKCQlsZXQgb2ZmZXJRdW90ZSA9CgkJCW9mZmVyUXVvdGVzWwoJCQkJc2Vzc2lvbkRhdGEuc2VsZWN0ZWRfb2ZmZXJzWzBdLmlkCgkJCV07CgoJCWNvbnN0IG9mZmVySWQgPSBzZXNzaW9uRGF0YS5zZWxlY3RlZF9vZmZlcnNbMF0uaWQ7CgoJCWlmIChvZmZlcklkID09PSAiRkxBVDUwIiAmJiB0b3RhbFF1YW50aXR5ID4gMCkgewoJCQlicmVha3VwT2JqZWN0LnB1c2gob2ZmZXJRdW90ZSk7CgkJCWxldCBvZmZlclByaWNlID0gcGFyc2VGbG9hdChvZmZlclF1b3RlLnByaWNlLnZhbHVlKTsKCQkJaWYgKGNhbmNlbGxlZCkgb2ZmZXJQcmljZSA9IDA7CgkJCXRvdGFsUHJpY2UgKz0gb2ZmZXJQcmljZTsKCQl9IGVsc2UgaWYgKG9mZmVySWQgPT09ICJjb21ibzEiICYmIGl0ZW1TZXQuc2l6ZSA+PSAzKSB7CgkJCWJyZWFrdXBPYmplY3QucHVzaChvZmZlclF1b3RlKTsKCQkJbGV0IG9mZmVyUHJpY2UgPSBwYXJzZUZsb2F0KG9mZmVyUXVvdGUucHJpY2UudmFsdWUpOwoJCQlpZiAoY2FuY2VsbGVkKSBvZmZlclByaWNlID0gMDsKCQkJdG90YWxQcmljZSArPSBvZmZlclByaWNlOwoJCX0gZWxzZSBpZiAoCgkJCW9mZmVySWQgPT09ICJidXkyZ2V0MyIgJiYKCQkJdG90YWxRdWFudGl0eSA+PSAyICYmCgkJCSFzZXNzaW9uRGF0YS5vdXRfb2Zfc3RvY2tfaXRlbV9pZHM/LmluY2x1ZGVzKCJJMiIpCgkJKSB7CgkJCWlmIChjYW5jZWxsZWQpIHsKCQkJCS8vQHRzLWlnbm9yZQoJCQkJb2ZmZXJRdW90ZVsiQG9uZGMvb3JnL2l0ZW1fcXVhbnRpdHkiXSA9IHsKCQkJCQljb3VudDogMCwKCQkJCX07CgkJCX0KCQkJYnJlYWt1cE9iamVjdC5wdXNoKG9mZmVyUXVvdGUpOwoJCX0KCX0KCXJldHVybiB7CgkJYnJlYWt1cDogYnJlYWt1cE9iamVjdCwKCQlwcmljZTogewoJCQljdXJyZW5jeTogIklOUiIsCgkJCXZhbHVlOiBgJHt0b3RhbFByaWNlLnRvRml4ZWQoMil9YCwKCQl9LAoJCXR0bDogIlAxRCIsCgl9Owp9Cgpjb25zdCBicmVha3VwSXRlbSA9IHsKICAiQG9uZGMvb3JnL2l0ZW1faWQiOiAiSTEiLAogICJAb25kYy9vcmcvaXRlbV9xdWFudGl0eSI6IHsKICAgIGNvdW50OiAxLAogIH0sCiAgdGl0bGU6ICJQbGFpbiBBdHRhIiwKICAiQG9uZGMvb3JnL3RpdGxlX3R5cGUiOiAiaXRlbSIsCiAgcHJpY2U6IHsKICAgIGN1cnJlbmN5OiAiSU5SIiwKICAgIHZhbHVlOiAiMTAwLjAwIiwKICB9LAogIGl0ZW06IHsKICAgIHF1YW50aXR5OiB7CiAgICAgIGF2YWlsYWJsZTogewogICAgICAgIGNvdW50OiAiOTkiLAogICAgICB9LAogICAgICBtYXhpbXVtOiB7CiAgICAgICAgY291bnQ6ICI5OSIsCiAgICAgIH0sCiAgICB9LAogICAgcHJpY2U6IHsKICAgICAgY3VycmVuY3k6ICJJTlIiLAogICAgICB2YWx1ZTogIjEwMC4wMCIsCiAgICB9LAogIH0sCn07Cgpjb25zdCBicmVha3VwID0gWwogIHsKICAgICJAb25kYy9vcmcvaXRlbV9pZCI6ICJGMSIsCiAgICB0aXRsZTogIkRlbGl2ZXJ5IGNoYXJnZXMiLAogICAgIkBvbmRjL29yZy90aXRsZV90eXBlIjogImRlbGl2ZXJ5IiwKICAgIHByaWNlOiB7CiAgICAgIGN1cnJlbmN5OiAiSU5SIiwKICAgICAgdmFsdWU6ICIwMC4wMCIsCiAgICB9LAogIH0sCiAgewogICAgIkBvbmRjL29yZy9pdGVtX2lkIjogIkYxIiwKICAgIHRpdGxlOiAiQ29udmVuaWVuY2UgRmVlIiwKICAgICJAb25kYy9vcmcvdGl0bGVfdHlwZSI6ICJtaXNjIiwKICAgIHByaWNlOiB7CiAgICAgIGN1cnJlbmN5OiAiSU5SIiwKICAgICAgdmFsdWU6ICIwMC4wMCIsCiAgICB9LAogIH0sCl07Cgphc3luYyBmdW5jdGlvbiBnZW5lcmF0ZSgKICBkZWZhdWx0UGF5bG9hZCwKICBzZXNzaW9uRGF0YQopIHsKICAgIGRlZmF1bHRQYXlsb2FkLmNvbnRleHQuYnBwX2lkID0gc2Vzc2lvbkRhdGE/LmJwcElkWzBdOwoJY29uc3Qgc2VsZWN0ZWRJdGVtc09iaiA9IHNlc3Npb25EYXRhLnNlbGVjdGVkX2l0ZW1zOwoJZGVmYXVsdFBheWxvYWQuY29udGV4dC5jaXR5ID0gc2Vzc2lvbkRhdGEucGF5bG9hZF9jaXR5WzBdOwogIGRlZmF1bHRQYXlsb2FkLm1lc3NhZ2Uub3JkZXIuaXRlbXMgPSBzZWxlY3RlZEl0ZW1zT2JqLm1hcCgoaXRlbSkgPT4gewogICAgcmV0dXJuIHsKICAgICAgaWQ6IGl0ZW0uaWQsCiAgICAgIGZ1bGZpbGxtZW50X2lkOiAiRjEiLAogICAgfTsKICB9KTsKICBjb25zdCBxdW90ZSA9IGNyZWF0ZVF1b3RlKAogICAgc2VsZWN0ZWRJdGVtc09iai5tYXAoKGl0ZW0pID0+IHsKICAgICAgcmV0dXJuIHsKICAgICAgICBpZDogaXRlbS5pZCwKICAgICAgICBjb3VudDogaXRlbS5xdWFudGl0eS5jb3VudCwKICAgICAgICBmdWxmaWxsbWVudF9pZDogIkYxIiwKICAgICAgfTsKICAgIH0pLAogICAgc2Vzc2lvbkRhdGEsCiAgICBkZWZhdWx0UGF5bG9hZCwKICAgIGRlZmF1bHRQYXlsb2FkLm1lc3NhZ2Uub3JkZXIuZnVsZmlsbG1lbnRzCiAgKTsKCWRlZmF1bHRQYXlsb2FkLm1lc3NhZ2Uub3JkZXIucXVvdGUgPSBxdW90ZTsKICBkZWZhdWx0UGF5bG9hZC5jb250ZXh0Lm1lc3NhZ2VfaWQ9c2Vzc2lvbkRhdGEubWVzc2FnZV9pZFswXQogIHJldHVybiBkZWZhdWx0UGF5bG9hZDsKfQo=
+      generate: LyoqCiAqIEdlbmVyYXRlcyB0aGUgbW9jayBwYXlsb2FkIGZvciBhbiBBUEkgY2FsbCBpbiB0aGUgdHJhbnNhY3Rpb24gZmxvdy4KICogVGhpcyBmdW5jdGlvbiBhbGxvd3MgY3VzdG9taXphdGlvbiBvZiB0aGUgZGVmYXVsdCBwYXlsb2FkIHVzaW5nIHNlc3Npb24gZGF0YQogKiBmcm9tIHByZXZpb3VzIHN0ZXBzIGFuZCB1c2VyIGlucHV0cy4KICogCiAqIEBwYXJhbSB7T2JqZWN0fSBkZWZhdWx0UGF5bG9hZCAtIFRoZSBiYXNlIHBheWxvYWQgb2JqZWN0IHdpdGggY29udGV4dCBhbHJlYWR5IHBvcHVsYXRlZC4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhIC0gRGF0YSBjb2xsZWN0ZWQgZnJvbSBwcmV2aW91cyB0cmFuc2FjdGlvbiBzdGVwcy4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhLnVzZXJfaW5wdXRzIC0gVXNlci1wcm92aWRlZCBpbnB1dCB2YWx1ZXMgZm9yIHRoaXMgc3RlcC4KICogQHBhcmFtIHsqfSBzZXNzaW9uRGF0YS5ba2V5XSAtIEFueSBzYXZlZCBkYXRhIGZyb20gcHJldmlvdXMgc3RlcHMgKGRlZmluZWQgaW4gc2F2ZURhdGEgY29uZmlnKS4KICogCiAqIEByZXR1cm5zIHtPYmplY3R9IFRoZSBnZW5lcmF0ZWQgcGF5bG9hZCBvYmplY3QgdG8gYmUgc2VudCBpbiB0aGUgQVBJIHJlcXVlc3QuCiAqLwpmdW5jdGlvbiBjcmVhdGVRdW90ZSgKCXNlbGVjdGVkSXRlbXMsCglzZXNzaW9uRGF0YSwKCWRlZmF1bHRQYXlsb2FkLAoJZnVsZmlsbG1lbnRzLAoJY2FuY2VsbGVkID0gZmFsc2UKKSB7CgoJbGV0IHRvdGFsUHJpY2UgPSAwOwoJbGV0IHRvdGFsUXVhbnRpdHkgPSAwOwoJbGV0IGl0ZW1TZXQgPSBuZXcgU2V0KCk7CglsZXQgYnJlYWt1cE9iamVjdCA9IFtdOwoJY29uc3QgY2F0YWxvZ0l0ZW1zID0gc2Vzc2lvbkRhdGEuUkVUMTBDYXRhbG9nLmNhdGFsb2dbCgkJImJwcC9wcm92aWRlcnMiCgldWzBdLml0ZW1zLmZpbHRlcigoaSkgPT4gewoJCWNvbnN0IGlkTWFwID0gc2VsZWN0ZWRJdGVtcy5tYXAoKGl0ZW0pID0+IGl0ZW0uaWQpOwoJCXJldHVybiBpZE1hcC5pbmNsdWRlcyhpLmlkKTsKCX0pOwoJCglmb3IgKGNvbnN0IHNlbGVjdGVkSXRlbSBvZiBzZWxlY3RlZEl0ZW1zID8/IFtdKSB7CgkJY29uc3QgZnVsZmlsbG1lbnQgPSBmdWxmaWxsbWVudHMuZmluZCgKCQkJKGYpID0+IGYuaWQgPT09IHNlbGVjdGVkSXRlbS5mdWxmaWxsbWVudF9pZAoJCSk7CgkJaWYgKAoJCQkhZnVsZmlsbG1lbnQgfHwKCQkJIVsiRGVsaXZlcnkiLCAiU2VsZi1QaWNrdXAiLCAiQnV5ZXItRGVsaXZlcnkiXS5pbmNsdWRlcygKCQkJCWZ1bGZpbGxtZW50LnR5cGUgPz8gIiIKCQkJKQoJCSkgewoJCQljb250aW51ZTsKCQl9CgkJY29uc3QgY2F0YWxvZ0l0ZW0gPSBjYXRhbG9nSXRlbXMuZmluZCgoaSkgPT4gaS5pZCA9PT0gc2VsZWN0ZWRJdGVtLmlkKTsKCQlpZiAoIWNhdGFsb2dJdGVtKSBjb250aW51ZTsgLy8gU2tpcCBpZiBpdGVtIG5vdCBmb3VuZCBpbiBjYXRhbG9nCgoJCWNvbnN0IHF1YW50aXR5ID0gY2FuY2VsbGVkID8gMCA6IHNlbGVjdGVkSXRlbS5jb3VudCA/PyAxOwoJCWNvbnN0IHByaWNlID0gcGFyc2VGbG9hdChjYXRhbG9nSXRlbS5wcmljZS52YWx1ZSkgKiBxdWFudGl0eTsKCQl0b3RhbFByaWNlICs9IHByaWNlOwoKCQljb25zdCBicmVha3VwQ2xvbmUgPSBKU09OLnBhcnNlKAoJCQlKU09OLnN0cmluZ2lmeShicmVha3VwSXRlbSkKCQkpOwoJCWJyZWFrdXBDbG9uZVsiQG9uZGMvb3JnL2l0ZW1faWQiXSA9IGNhdGFsb2dJdGVtLmlkOwoJCWJyZWFrdXBDbG9uZS50aXRsZSA9IGNhdGFsb2dJdGVtLmRlc2NyaXB0b3IubmFtZTsKCQlicmVha3VwQ2xvbmVbIkBvbmRjL29yZy9pdGVtX3F1YW50aXR5Il0uY291bnQgPSBxdWFudGl0eTsKCQlicmVha3VwQ2xvbmUucHJpY2UudmFsdWUgPSBgJHtwcmljZS50b0ZpeGVkKDIpfWA7CgkJYnJlYWt1cENsb25lLml0ZW0ucHJpY2UudmFsdWUgPSBjYXRhbG9nSXRlbS5wcmljZS52YWx1ZTsKCQlicmVha3VwT2JqZWN0LnB1c2goYnJlYWt1cENsb25lKTsKCgkJaWYgKHNlc3Npb25EYXRhLm91dF9vZl9zdG9ja19pdGVtX2lkcz8uaW5jbHVkZXMoY2F0YWxvZ0l0ZW0uaWQpKSB7CgkJCWJyZWFrdXBDbG9uZS5pdGVtLnF1YW50aXR5LmF2YWlsYWJsZS5jb3VudCA9ICIwIjsKCQkJYnJlYWt1cENsb25lLml0ZW0ucXVhbnRpdHkubWF4aW11bS5jb3VudCA9ICIwIjsKCQkJYnJlYWt1cENsb25lWyJAb25kYy9vcmcvdGl0bGVfdHlwZSJdID0gIml0ZW0iOwoJCQlkZWZhdWx0UGF5bG9hZC5lcnJvciA9IHsKCQkJCXR5cGU6ICJET01BSU4tRVJST1IiLAoJCQkJY29kZTogIjQwMDAyIiwKCQkJCW1lc3NhZ2U6IGBJdGVtIHdpdGggaWQ6ICR7Y2F0YWxvZ0l0ZW0uaWR9IGlzIG91dCBvZiBzdG9ja2AsCgkJCX07CgkJfSBlbHNlIHsKCQkJdG90YWxRdWFudGl0eSArPSBzZWxlY3RlZEl0ZW0uY291bnQgPz8gMDsKCQkJaWYgKHF1YW50aXR5ID4gMCkgaXRlbVNldC5hZGQoY2F0YWxvZ0l0ZW0uaWQpOwoJCX0KCgkJaWYgKHNlc3Npb25EYXRhLnNlYXJjaF9iYXBfdGVybXM/Lmxpc3Q/LnNvbWUodCA9PiB0LmNvZGUgPT09ICIwMEEiKSkgewoJCQlmb3IgKGNvbnN0IGZlZSBvZiBucEZlZXNicmVha3VwKSB7CgkJCQljb25zdCBmZWVDbG9uZSA9IEpTT04ucGFyc2UoSlNPTi5zdHJpbmdpZnkoZmVlKSk7CgkJCQlmZWVDbG9uZVsiQG9uZGMvb3JnL2l0ZW1faWQiXSA9IGNhdGFsb2dJdGVtLmlkOwoJCQkJYnJlYWt1cE9iamVjdC5wdXNoKGZlZUNsb25lKTsKCQkJCXRvdGFsUHJpY2UgKz0gcGFyc2VGbG9hdChmZWVDbG9uZS5wcmljZS52YWx1ZSA/PyAiMCIpOwoJCQl9CgkJfQoJfQoKCWJyZWFrdXBPYmplY3QucHVzaChicmVha3VwWzBdKTsKCWJyZWFrdXBPYmplY3QucHVzaChicmVha3VwWzFdKTsKCWlmIChzZXNzaW9uRGF0YS5zZWxlY3RlZF9vZmZlcnMgJiYgc2Vzc2lvbkRhdGEuc2VsZWN0ZWRfb2ZmZXJzLmxlbmd0aCA+IDApIHsKCQlsZXQgb2ZmZXJRdW90ZSA9CgkJCW9mZmVyUXVvdGVzWwoJCQkJc2Vzc2lvbkRhdGEuc2VsZWN0ZWRfb2ZmZXJzWzBdLmlkCgkJCV07CgoJCWNvbnN0IG9mZmVySWQgPSBzZXNzaW9uRGF0YS5zZWxlY3RlZF9vZmZlcnNbMF0uaWQ7CgoJCWlmIChvZmZlcklkID09PSAiRkxBVDUwIiAmJiB0b3RhbFF1YW50aXR5ID4gMCkgewoJCQlicmVha3VwT2JqZWN0LnB1c2gob2ZmZXJRdW90ZSk7CgkJCWxldCBvZmZlclByaWNlID0gcGFyc2VGbG9hdChvZmZlclF1b3RlLnByaWNlLnZhbHVlKTsKCQkJaWYgKGNhbmNlbGxlZCkgb2ZmZXJQcmljZSA9IDA7CgkJCXRvdGFsUHJpY2UgKz0gb2ZmZXJQcmljZTsKCQl9IGVsc2UgaWYgKG9mZmVySWQgPT09ICJjb21ibzEiICYmIGl0ZW1TZXQuc2l6ZSA+PSAzKSB7CgkJCWJyZWFrdXBPYmplY3QucHVzaChvZmZlclF1b3RlKTsKCQkJbGV0IG9mZmVyUHJpY2UgPSBwYXJzZUZsb2F0KG9mZmVyUXVvdGUucHJpY2UudmFsdWUpOwoJCQlpZiAoY2FuY2VsbGVkKSBvZmZlclByaWNlID0gMDsKCQkJdG90YWxQcmljZSArPSBvZmZlclByaWNlOwoJCX0gZWxzZSBpZiAoCgkJCW9mZmVySWQgPT09ICJidXkyZ2V0MyIgJiYKCQkJdG90YWxRdWFudGl0eSA+PSAyICYmCgkJCSFzZXNzaW9uRGF0YS5vdXRfb2Zfc3RvY2tfaXRlbV9pZHM/LmluY2x1ZGVzKCJJMiIpCgkJKSB7CgkJCWlmIChjYW5jZWxsZWQpIHsKCQkJCS8vQHRzLWlnbm9yZQoJCQkJb2ZmZXJRdW90ZVsiQG9uZGMvb3JnL2l0ZW1fcXVhbnRpdHkiXSA9IHsKCQkJCQljb3VudDogMCwKCQkJCX07CgkJCX0KCQkJYnJlYWt1cE9iamVjdC5wdXNoKG9mZmVyUXVvdGUpOwoJCX0KCX0KCXJldHVybiB7CgkJYnJlYWt1cDogYnJlYWt1cE9iamVjdCwKCQlwcmljZTogewoJCQljdXJyZW5jeTogIklOUiIsCgkJCXZhbHVlOiBgJHt0b3RhbFByaWNlLnRvRml4ZWQoMil9YCwKCQl9LAoJCXR0bDogIlAxRCIsCgl9Owp9Cgpjb25zdCBicmVha3VwSXRlbSA9IHsKICAiQG9uZGMvb3JnL2l0ZW1faWQiOiAiSTEiLAogICJAb25kYy9vcmcvaXRlbV9xdWFudGl0eSI6IHsKICAgIGNvdW50OiAxLAogIH0sCiAgdGl0bGU6ICJXaGVhdCBTZWVkIiwKICAiQG9uZGMvb3JnL3RpdGxlX3R5cGUiOiAiaXRlbSIsCiAgcHJpY2U6IHsKICAgIGN1cnJlbmN5OiAiSU5SIiwKICAgIHZhbHVlOiAiMTAwLjAwIiwKICB9LAogIGl0ZW06IHsKICAgIHF1YW50aXR5OiB7CiAgICAgIGF2YWlsYWJsZTogewogICAgICAgIGNvdW50OiAiOTkiLAogICAgICB9LAogICAgICBtYXhpbXVtOiB7CiAgICAgICAgY291bnQ6ICI5OSIsCiAgICAgIH0sCiAgICB9LAogICAgcHJpY2U6IHsKICAgICAgY3VycmVuY3k6ICJJTlIiLAogICAgICB2YWx1ZTogIjEwMC4wMCIsCiAgICB9LAogIH0sCn07Cgpjb25zdCBicmVha3VwID0gWwogIHsKICAgICJAb25kYy9vcmcvaXRlbV9pZCI6ICJGMSIsCiAgICB0aXRsZTogIkRlbGl2ZXJ5IGNoYXJnZXMiLAogICAgIkBvbmRjL29yZy90aXRsZV90eXBlIjogImRlbGl2ZXJ5IiwKICAgIHByaWNlOiB7CiAgICAgIGN1cnJlbmN5OiAiSU5SIiwKICAgICAgdmFsdWU6ICIwMC4wMCIsCiAgICB9LAogIH0sCiAgewogICAgIkBvbmRjL29yZy9pdGVtX2lkIjogIkYxIiwKICAgIHRpdGxlOiAiQ29udmVuaWVuY2UgRmVlIiwKICAgICJAb25kYy9vcmcvdGl0bGVfdHlwZSI6ICJtaXNjIiwKICAgIHByaWNlOiB7CiAgICAgIGN1cnJlbmN5OiAiSU5SIiwKICAgICAgdmFsdWU6ICIwMC4wMCIsCiAgICB9LAogIH0sCl07Cgphc3luYyBmdW5jdGlvbiBnZW5lcmF0ZSgKICBkZWZhdWx0UGF5bG9hZCwKICBzZXNzaW9uRGF0YQopIHsKICAgIGRlZmF1bHRQYXlsb2FkLmNvbnRleHQuYnBwX2lkID0gc2Vzc2lvbkRhdGE/LmJwcElkWzBdOwoJY29uc3Qgc2VsZWN0ZWRJdGVtc09iaiA9IHNlc3Npb25EYXRhLnNlbGVjdGVkX2l0ZW1zOwoJZGVmYXVsdFBheWxvYWQuY29udGV4dC5jaXR5ID0gc2Vzc2lvbkRhdGEucGF5bG9hZF9jaXR5WzBdOwogIGRlZmF1bHRQYXlsb2FkLm1lc3NhZ2Uub3JkZXIuaXRlbXMgPSBzZWxlY3RlZEl0ZW1zT2JqLm1hcCgoaXRlbSkgPT4gewogICAgcmV0dXJuIHsKICAgICAgaWQ6IGl0ZW0uaWQsCiAgICAgIGZ1bGZpbGxtZW50X2lkOiAiRjEiLAogICAgfTsKICB9KTsKICBjb25zdCBxdW90ZSA9IGNyZWF0ZVF1b3RlKAogICAgc2VsZWN0ZWRJdGVtc09iai5tYXAoKGl0ZW0pID0+IHsKICAgICAgcmV0dXJuIHsKICAgICAgICBpZDogaXRlbS5pZCwKICAgICAgICBjb3VudDogaXRlbS5xdWFudGl0eS5jb3VudCwKICAgICAgICBmdWxmaWxsbWVudF9pZDogIkYxIiwKICAgICAgfTsKICAgIH0pLAogICAgc2Vzc2lvbkRhdGEsCiAgICBkZWZhdWx0UGF5bG9hZCwKICAgIGRlZmF1bHRQYXlsb2FkLm1lc3NhZ2Uub3JkZXIuZnVsZmlsbG1lbnRzCiAgKTsKCWRlZmF1bHRQYXlsb2FkLm1lc3NhZ2Uub3JkZXIucXVvdGUgPSBxdW90ZTsKICBkZWZhdWx0UGF5bG9hZC5jb250ZXh0Lm1lc3NhZ2VfaWQ9c2Vzc2lvbkRhdGEubWVzc2FnZV9pZFswXQogIHJldHVybiBkZWZhdWx0UGF5bG9hZDsKfQo=
       validate: LyoqCiAqIFZhbGlkYXRlcyB0aGUgaW5jb21pbmcgcmVxdWVzdCBwYXlsb2FkIGZvciBhbiBBUEkgY2FsbCBpbiB0aGUgdHJhbnNhY3Rpb24gZmxvdy4KICogCiAqIEBwYXJhbSB7T2JqZWN0fSB0YXJnZXRQYXlsb2FkIC0gVGhlIGluY29taW5nIHJlcXVlc3QgcGF5bG9hZCB0byB2YWxpZGF0ZS4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhIC0gRGF0YSBjb2xsZWN0ZWQgZnJvbSBwcmV2aW91cyB0cmFuc2FjdGlvbiBzdGVwcy4KICogCiAqIEByZXR1cm5zIHtPYmplY3R9IHsgdmFsaWQ6IGJvb2xlYW4sIGNvZGU6IG51bWJlciwgZGVzY3JpcHRpb246IHN0cmluZyB9CiAqLwpmdW5jdGlvbiB2YWxpZGF0ZSh0YXJnZXRQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogIHJldHVybiB7IHZhbGlkOiB0cnVlLCBjb2RlOiAyMDAsIGRlc2NyaXB0aW9uOiAiVmFsaWQgcmVxdWVzdCIgfTsKfQ==
       requirements: ZnVuY3Rpb24gbWVldHNSZXF1aXJlbWVudHMoc2Vzc2lvbkRhdGEpewogIC8vIENoZWNrIGZvciBzZWxlY3RlZF9pdGVtcwogIGlmICghc2Vzc2lvbkRhdGEuc2VsZWN0ZWRfaXRlbXMgfHwgc2Vzc2lvbkRhdGEuc2VsZWN0ZWRfaXRlbXMubGVuZ3RoID09PSAwKSB7CiAgICByZXR1cm4gewogICAgICB2YWxpZDogZmFsc2UsCiAgICAgIGRlc2NyaXB0aW9uOiAiTm8gc2VsZWN0ZWRfaXRlbXMgYXZhaWxhYmxlIGluIHNlc3Npb24gZGF0YSIsCiAgICAgIGNvZGU6ICJNSVNTSU5HX1NFTEVDVEVEX0lURU1TIiwKICAgIH07CiAgfQoKICAvLyBDaGVjayBmb3IgcGF5bG9hZF9jaXR5CiAgaWYgKCFzZXNzaW9uRGF0YS5wYXlsb2FkX2NpdHkpIHsKICAgIHJldHVybiB7CiAgICAgIHZhbGlkOiBmYWxzZSwKICAgICAgZGVzY3JpcHRpb246ICJObyBwYXlsb2FkX2NpdHkgYXZhaWxhYmxlIGluIHNlc3Npb24gZGF0YSIsCiAgICAgIGNvZGU6ICJNSVNTSU5HX1BBWUxPQURfQ0lUWSIsCiAgICB9OwogIH0KCiAgLy8gQ2hlY2sgZm9yIHNlbGVjdGVkX2Z1bGZpbGxtZW50cwogIGlmICgKICAgICFzZXNzaW9uRGF0YS5zZWxlY3RlZF9mdWxmaWxsbWVudHMgfHwKICAgIHNlc3Npb25EYXRhLnNlbGVjdGVkX2Z1bGZpbGxtZW50cy5sZW5ndGggPT09IDAKICApIHsKICAgIHJldHVybiB7CiAgICAgIHZhbGlkOiBmYWxzZSwKICAgICAgZGVzY3JpcHRpb246ICJObyBzZWxlY3RlZF9mdWxmaWxsbWVudHMgYXZhaWxhYmxlIGluIHNlc3Npb24gZGF0YSIsCiAgICAgIGNvZGU6ICJNSVNTSU5HX1NFTEVDVEVEX0ZVTEZJTExNRU5UUyIsCiAgICB9OwogIH0KCiAgLy8gQ2hlY2sgZm9yIHByb3ZpZGVyCiAgaWYgKCFzZXNzaW9uRGF0YS5wcm92aWRlcikgewogICAgcmV0dXJuIHsKICAgICAgdmFsaWQ6IGZhbHNlLAogICAgICBkZXNjcmlwdGlvbjogIk5vIHByb3ZpZGVyIGF2YWlsYWJsZSBpbiBzZXNzaW9uIGRhdGEiLAogICAgICBjb2RlOiAiTUlTU0lOR19QUk9WSURFUiIsCiAgICB9OwogIH0KCiAgLy8gQWxsIHJlcXVpcmVtZW50cyBzYXRpc2ZpZWQKICByZXR1cm4gewogICAgdmFsaWQ6IHRydWUsCiAgICBkZXNjcmlwdGlvbjogIkFsbCBDaGVja3MgcGFzc2VzIHN1Y2Nlc3NmdWxseSIsCiAgICBjb2RlOiAiMjAwIiwKICB9Owp9Cg==
       defaultPayload:
@@ -196,7 +196,7 @@ steps:
                 - "@ondc/org/item_id": I1
                   "@ondc/org/item_quantity":
                     count: 1
-                  title: Plain Atta
+                  title: Wheat Seed
                   "@ondc/org/title_type": item
                   price:
                     currency: INR
@@ -277,7 +277,7 @@ steps:
                   - "@ondc/org/item_id": I1
                     "@ondc/org/item_quantity":
                       count: 1
-                    title: Plain Atta
+                    title: Wheat Seed
                     "@ondc/org/title_type": item
                     price:
                       currency: INR
@@ -536,7 +536,7 @@ steps:
                 - "@ondc/org/item_id": I1
                   "@ondc/org/item_quantity":
                     count: 1
-                  title: Plain Atta
+                  title: Wheat Seed
                   "@ondc/org/title_type": item
                   price:
                     currency: INR
@@ -669,7 +669,7 @@ steps:
                   - "@ondc/org/item_id": I1
                     "@ondc/org/item_quantity":
                       count: 1
-                    title: Plain Atta
+                    title: Wheat Seed
                     "@ondc/org/title_type": item
                     price:
                       currency: INR
@@ -837,7 +837,7 @@ steps:
                 - "@ondc/org/item_id": I1
                   "@ondc/org/item_quantity":
                     count: 1
-                  title: Plain Atta
+                  title: Wheat Seed
                   "@ondc/org/title_type": item
                   price:
                     currency: INR
@@ -987,7 +987,7 @@ steps:
                   - "@ondc/org/item_id": I1
                     "@ondc/org/item_quantity":
                       count: 1
-                    title: Plain Atta
+                    title: Wheat Seed
                     "@ondc/org/title_type": item
                     price:
                       currency: INR
@@ -1154,7 +1154,7 @@ steps:
                 - "@ondc/org/item_id": I1
                   "@ondc/org/item_quantity":
                     count: 1
-                  title: Plain Atta
+                  title: Wheat Seed
                   "@ondc/org/title_type": item
                   price:
                     currency: INR
@@ -1314,7 +1314,7 @@ steps:
                   - "@ondc/org/item_id": I1
                     "@ondc/org/item_quantity":
                       count: 1
-                    title: Plain Atta
+                    title: Wheat Seed
                     "@ondc/org/title_type": item
                     price:
                       currency: INR
@@ -1515,7 +1515,7 @@ steps:
                 - "@ondc/org/item_id": I1
                   "@ondc/org/item_quantity":
                     count: 1
-                  title: Plain Atta
+                  title: Wheat Seed
                   "@ondc/org/title_type": item
                   price:
                     currency: INR
@@ -1682,7 +1682,7 @@ steps:
                   - "@ondc/org/item_id": I1
                     "@ondc/org/item_quantity":
                       count: 1
-                    title: Plain Atta
+                    title: Wheat Seed
                     "@ondc/org/title_type": item
                     price:
                       currency: INR
@@ -1859,7 +1859,7 @@ steps:
                 - "@ondc/org/item_id": I1
                   "@ondc/org/item_quantity":
                     count: 1
-                  title: Plain Atta
+                  title: Wheat Seed
                   "@ondc/org/title_type": item
                   price:
                     currency: INR
@@ -2026,7 +2026,7 @@ steps:
                   - "@ondc/org/item_id": I1
                     "@ondc/org/item_quantity":
                       count: 1
-                    title: Plain Atta
+                    title: Wheat Seed
                     "@ondc/org/title_type": item
                     price:
                       currency: INR
@@ -2203,7 +2203,7 @@ steps:
                 - "@ondc/org/item_id": I1
                   "@ondc/org/item_quantity":
                     count: 1
-                  title: Plain Atta
+                  title: Wheat Seed
                   "@ondc/org/title_type": item
                   price:
                     currency: INR
@@ -2373,7 +2373,7 @@ steps:
                   - "@ondc/org/item_id": I1
                     "@ondc/org/item_quantity":
                       count: 1
-                    title: Plain Atta
+                    title: Wheat Seed
                     "@ondc/org/title_type": item
                     price:
                       currency: INR
@@ -2550,7 +2550,7 @@ steps:
                 - "@ondc/org/item_id": I1
                   "@ondc/org/item_quantity":
                     count: 1
-                  title: Plain Atta
+                  title: Wheat Seed
                   "@ondc/org/title_type": item
                   price:
                     currency: INR
@@ -2721,7 +2721,7 @@ steps:
                   - "@ondc/org/item_id": I1
                     "@ondc/org/item_quantity":
                       count: 1
-                    title: Plain Atta
+                    title: Wheat Seed
                     "@ondc/org/title_type": item
                     price:
                       currency: INR
@@ -3026,7 +3026,7 @@ steps:
                 - "@ondc/org/item_id": I1
                   "@ondc/org/item_quantity":
                     count: 1
-                  title: Plain Atta
+                  title: Wheat Seed
                   "@ondc/org/title_type": item
                   price:
                     currency: INR
@@ -3199,7 +3199,7 @@ steps:
                   - "@ondc/org/item_id": I1
                     "@ondc/org/item_quantity":
                       count: 1
-                    title: Plain Atta
+                    title: Wheat Seed
                     "@ondc/org/title_type": item
                     price:
                       currency: INR
@@ -3380,7 +3380,7 @@ steps:
                 - "@ondc/org/item_id": I1
                   "@ondc/org/item_quantity":
                     count: 1
-                  title: Plain Atta
+                  title: Wheat Seed
                   "@ondc/org/title_type": item
                   price:
                     currency: INR
@@ -3553,7 +3553,7 @@ steps:
                   - "@ondc/org/item_id": I1
                     "@ondc/org/item_quantity":
                       count: 1
-                    title: Plain Atta
+                    title: Wheat Seed
                     "@ondc/org/title_type": item
                     price:
                       currency: INR
@@ -7100,7 +7100,7 @@ steps:
                 - "@ondc/org/item_id": I1
                   "@ondc/org/item_quantity":
                     count: 1
-                  title: Atta
+                  title: Wheat Seed
                   "@ondc/org/title_type": item
                   price:
                     currency: INR
@@ -7399,7 +7399,7 @@ steps:
                   - "@ondc/org/item_id": I1
                     "@ondc/org/item_quantity":
                       count: 1
-                    title: Plain Atta
+                    title: Wheat Seed
                     "@ondc/org/title_type": item
                     price:
                       currency: INR

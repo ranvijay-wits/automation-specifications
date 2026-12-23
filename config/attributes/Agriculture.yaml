@@ -486,7 +486,7 @@ attribute_set:
               name:
                 _description:
                   required: refer to validations.yaml
-                  usage: Plain Atta
+                  usage: Wheat Seed
                   info: Name of the item
                   owner: BAP
                   type: string
@@ -507,14 +507,14 @@ attribute_set:
               short_desc:
                 _description:
                   required: refer to validations.yaml
-                  usage: Plain Atta
+                  usage: Wheat Seed
                   info: Short description of the item
                   owner: BAP
                   type: string
               long_desc:
                 _description:
                   required: refer to validations.yaml
-                  usage: Plain Atta
+                  usage: Wheat Seed
                   info: Detailed description of the item
                   owner: BAP
                   type: string
@@ -646,7 +646,7 @@ attribute_set:
             category_id:
               _description:
                 required: refer to validations.yaml
-                usage: Atta, Flours and Sooji
+                usage: Seed
                 info: Item category classification
                 owner: BAP
                 type: string
@@ -1228,7 +1228,7 @@ attribute_set:
               name:
                 _description:
                   required: refer to validations.yaml
-                  usage: Plain Atta
+                  usage: Wheat Seed
                   info: The BPP returns the human-readable name of the product category to allow the BAP to display organized groupings of items to the buyer.
                   owner: BPP
                   type: string
@@ -1983,7 +1983,7 @@ attribute_set:
             title:
               _description:
                 required: refer to validations.yaml
-                usage: Plain Atta
+                usage: Wheat Seed
                 info: The BPP returns the descriptive name of a specific discount offer in the quote breakup. This value is anchored in the session as part of the quote and reused across subsequent order steps.
                 owner: BPP
                 type: string
@@ -2997,7 +2997,7 @@ attribute_set:
             title:
               _description:
                 required: refer to validations.yaml
-                usage: Plain Atta
+                usage: Wheat Seed
                 info: The BPP returns the descriptive name of a specific discount offer in the quote breakup. This value is anchored in the session as part of the quote and reused across subsequent order steps.
                 owner: BPP
                 type: string
@@ -4762,7 +4762,7 @@ attribute_set:
             title:
               _description:
                 required: refer to validations.yaml
-                usage: Pavizham Rice 10KG
+                usage: Paddy Seed 10KG
                 info: The title or name of the quoted item
                 owner: BAP
                 type: string
@@ -7268,7 +7268,7 @@ attribute_set:
             title:
               _description:
                 required: refer to validations.yaml
-                usage: Pavizham Rice 10KG
+                usage: Paddy Seed 10KG
                 info: Item title in quote breakup
                 owner: BAP
                 type: string
@@ -8604,7 +8604,7 @@ attribute_set:
             title:
               _description:
                 required: refer to validations.yaml
-                usage: Plain Atta
+                usage: Wheat Seed
                 info: The BPP returns the descriptive name of a specific discount offer in the quote breakup. This value is anchored in the session as part of the quote and reused across subsequent order steps.
                 owner: BPP
                 type: string
